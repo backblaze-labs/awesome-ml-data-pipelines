@@ -106,6 +106,34 @@
   b2_integration: ""
   last_verified: 2026-05-04
 
+- name: Temporal
+  url: https://temporal.io
+  docs_url: https://docs.temporal.io
+  description: Durable-execution platform for running long-lived workflows defined as code, with SDKs for Go, Java, Python, TypeScript, and .NET.
+  category: workflow-orchestration
+  github: temporalio/temporal
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Apache DolphinScheduler
+  url: https://dolphinscheduler.apache.org
+  description: Distributed workflow scheduler for data pipelines with a visual DAG editor, Python SDK, and REST API.
+  category: workflow-orchestration
+  github: apache/dolphinscheduler
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Luigi
+  url: https://luigi.readthedocs.io
+  description: Python module for building batch-job pipelines with dependency resolution and task targets.
+  category: workflow-orchestration
+  github: spotify/luigi
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- ML Pipeline Frameworks ----------------
 
 - name: ZenML
@@ -179,6 +207,16 @@
     - {language: Python}
   b2_integration: ""
   last_verified: 2026-04-21
+
+- name: ClearML
+  url: https://clear.ml
+  docs_url: https://clear.ml/docs
+  description: Open-source MLOps suite covering experiment tracking, pipelines, data management, and remote execution agents.
+  category: ml-pipeline-frameworks
+  github: clearml/clearml
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
 
 # ---------------- Data Versioning and Lineage ----------------
 
@@ -441,6 +479,15 @@
   b2_integration: ""
   last_verified: 2026-04-17
 
+- name: Chronon
+  url: https://chronon.ai
+  description: Feature platform from Airbnb that defines features once and serves them consistently for training and online inference.
+  category: feature-stores
+  github: airbnb/chronon
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- Data Processing Engines ----------------
 
 - name: Apache Spark
@@ -548,6 +595,26 @@
     - {language: Python}
   b2_integration: ""
   last_verified: 2026-06-01
+
+- name: Daft
+  url: https://daft.ai
+  docs_url: https://docs.daft.ai
+  description: Distributed DataFrame and query engine for multimodal data (images, audio, video, structured) with a Python API and Ray integration.
+  category: data-processing-engines
+  github: Eventual-Inc/Daft
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: NVIDIA NeMo Curator
+  url: https://github.com/NVIDIA-NeMo/Curator
+  docs_url: https://docs.nvidia.com/nemo/curator/latest/
+  description: GPU-accelerated toolkit for scalable curation and pre-processing of text, image, and video training data.
+  category: data-processing-engines
+  github: NVIDIA-NeMo/Curator
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
 
 # ---------------- Streaming and Ingest ----------------
 
@@ -692,6 +759,16 @@
   b2_integration: ""
   last_verified: 2026-05-04
 
+- name: Apache SeaTunnel
+  url: https://seatunnel.apache.org
+  docs_url: https://seatunnel.apache.org/docs/
+  description: Distributed data-integration tool for batch and streaming sync across 100+ connectors.
+  category: streaming-and-ingest
+  github: apache/seatunnel
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- Data Labeling ----------------
 
 - name: Label Studio
@@ -769,6 +846,24 @@
     - {language: Python}
   b2_integration: ""
   last_verified: 2026-06-01
+
+- name: Potato
+  url: https://www.potatoannotator.com
+  description: Self-hosted, config-driven annotation tool for text, audio, image, and video with LLM-assisted labeling.
+  category: data-labeling
+  github: davidjurgens/potato
+  license: GPL-3.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Datumaro
+  url: https://open-edge-platform.github.io/datumaro
+  description: Python library and CLI to build, convert, analyze, and manage computer-vision datasets and annotation formats.
+  category: data-labeling
+  github: open-edge-platform/datumaro
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
 
 # ---------------- Storage Formats and Lakehouses ----------------
 
@@ -865,6 +960,25 @@
   b2_integration: ""
   last_verified: 2026-06-01
 
+- name: Apache XTable
+  url: https://xtable.apache.org
+  description: Cross-table converter providing metadata interoperability between Apache Iceberg, Delta Lake, and Apache Hudi.
+  category: storage-formats-and-lakehouses
+  github: apache/incubator-xtable
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: DuckLake
+  url: https://ducklake.select
+  docs_url: https://ducklake.select/docs/stable/
+  description: Lakehouse table format that keeps catalog metadata in a SQL database and data in Parquet files, with a DuckDB extension.
+  category: storage-formats-and-lakehouses
+  github: duckdb/ducklake
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- Templates and Example Projects ----------------
 
 - name: Awesome MLOps (visenger)
@@ -874,3 +988,12 @@
   github: visenger/awesome-mlops
   b2_integration: ""
   last_verified: 2026-04-17
+
+- name: Cookiecutter Data Science
+  url: https://cookiecutter-data-science.drivendata.org
+  description: Project template with a standardized directory structure for reproducible data-science work.
+  category: templates-and-example-projects
+  github: drivendataorg/cookiecutter-data-science
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
