@@ -39,9 +39,12 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Dagster](https://dagster.io)** – Asset-oriented orchestrator with strong typing, data-asset lineage, and dev/prod parity. [Docs](https://docs.dagster.io) | SDK: Python
 - **[Kedro](https://kedro.org)** – Opinionated Python framework for modular, reproducible data-science code. Pluggable runners for Airflow, Dagster, Databricks. [Docs](https://docs.kedro.org) | SDK: Python
 - **[Flyte](https://flyte.org)** – Kubernetes-native workflow engine focused on typed, reproducible ML pipelines. Graduated LF AI & Data project. [Docs](https://docs.flyte.org) | SDK: Python
+- **[Apache DolphinScheduler](https://dolphinscheduler.apache.org)** – Distributed workflow scheduler for data pipelines with a visual DAG editor, Python SDK, and REST API.
 - **[Kestra](https://kestra.io)** – Declarative, event-driven workflow orchestrator. Workflows defined in YAML, 1300+ plugins, supports Python/Bash/Go/Node.js tasks. Built for data, AI, and infrastructure pipelines at scale. [Docs](https://kestra.io/docs)
+- **[Luigi](https://luigi.readthedocs.io)** – Python module for building batch-job pipelines with dependency resolution and task targets.
 - **[Maestro](https://github.com/Netflix/maestro)** – Netflix's horizontally scalable workflow-as-a-service orchestrator for data and ML pipelines. Supports acyclic and cyclic workflows, foreach loops, subworkflows, and millions of daily job executions.
 - **[Mage AI](https://www.mage.ai)** – Notebook-style data pipeline builder supporting Python, SQL, and R. Handles batch, streaming, and dbt transformations with built-in scheduling and observability. [Docs](https://docs.mage.ai) | SDK: Python
+- **[Temporal](https://temporal.io)** – Durable-execution platform for running long-lived workflows defined as code, with SDKs for Go, Java, Python, TypeScript, and .NET. [Docs](https://docs.temporal.io)
 
 ## ML Pipeline Frameworks
 
@@ -52,6 +55,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[ZenML](https://zenml.io)** – MLOps framework standardising production ML pipelines across orchestrators, experiment trackers, and model registries. [Docs](https://docs.zenml.io) | SDK: Python
 - **[Kubeflow Pipelines](https://www.kubeflow.org/docs/components/pipelines/)** – Container-based ML workflow platform running on Kubernetes. Standard on Vertex AI Pipelines. [Docs](https://www.kubeflow.org/docs/components/pipelines/overview/)
 - **[Apache Hamilton](https://hamilton.apache.org)** – Lightweight Python framework for defining modular, testable dataflows as DAGs of regular functions. Runs in scripts, notebooks, Airflow, and FastAPI. [Docs](https://hamilton.apache.org) | SDK: Python
+- **[ClearML](https://clear.ml)** – Open-source MLOps suite covering experiment tracking, pipelines, data management, and remote execution agents. [Docs](https://clear.ml/docs)
 - **[MLRun](https://www.mlrun.org)** – Open-source MLOps orchestration platform. Automates data preparation, model training, deployment, and monitoring with built-in lineage tracking across multi-cloud and on-prem infrastructure. [Docs](https://docs.mlrun.org/en/stable/) | SDK: Python
 
 ## Data Versioning and Lineage
@@ -84,6 +88,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 
 - **[Feast](https://feast.dev)** – Open-source feature store with pluggable offline stores (Parquet on S3), online stores (Redis/DynamoDB), and registries. [Docs](https://docs.feast.dev) | SDK: Python
 - **[Hopsworks](https://www.hopsworks.ai)** – End-to-end ML platform with a built-in feature store. Supports time-travel on Hudi/Iceberg offline tables. [Docs](https://docs.hopsworks.ai)
+- **[Chronon](https://chronon.ai)** – Feature platform from Airbnb that defines features once and serves them consistently for training and online inference.
 - **[Featureform](https://www.featureform.com)** – Virtual feature store that orchestrates existing data infrastructure. Define, version, and serve ML features via a declarative Python API without replacing current systems. [Docs](https://docs.featureform.com) | SDK: Python
 - **[Tecton](https://www.tecton.ai)** – Enterprise feature platform from the creators of Michelangelo at Uber. Real-time and batch feature engineering. [Docs](https://docs.tecton.ai)
 
@@ -98,7 +103,9 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[dbt Core](https://www.getdbt.com)** – SQL-first transformation framework for analytics and ML feature tables. Deep integration with warehouses and lakehouses. [Docs](https://docs.getdbt.com) | SDK: Python
 - **[Apache Beam](https://beam.apache.org)** – Unified programming model for batch and streaming data processing. Runs on Flink, Spark, Dataflow, and more. [Docs](https://beam.apache.org/documentation/)
 - **[Apache DataFusion](https://datafusion.apache.org)** – Extensible query engine written in Rust using Apache Arrow in-memory format. Embeddable, multi-threaded, vectorized execution with SQL and DataFrame APIs; Python bindings via datafusion-python. [Docs](https://datafusion.apache.org/user-guide/introduction.html) | SDK: Python, Rust
+- **[Daft](https://daft.ai)** – Distributed DataFrame and query engine for multimodal data (images, audio, video, structured) with a Python API and Ray integration. [Docs](https://docs.daft.ai)
 - **[Ibis](https://ibis-project.org)** – Portable Python dataframe library with a unified API across 20+ backends including DuckDB, Polars, BigQuery, Snowflake, and Spark. Write transformation logic once and run it on any supported engine. [Docs](https://ibis-project.org/docs/) | SDK: Python
+- **[NVIDIA NeMo Curator](https://github.com/NVIDIA-NeMo/Curator)** – GPU-accelerated toolkit for scalable curation and pre-processing of text, image, and video training data. [Docs](https://docs.nvidia.com/nemo/curator/latest/)
 - **[SQLMesh](https://github.com/SQLMesh/sqlmesh)** – SQL-first data transformation framework backward-compatible with dbt. Adds virtual dev environments, column-level lineage, and automatic incremental backfills. [Docs](https://sqlmesh.readthedocs.io/en/stable/) | SDK: Python
 
 ## Streaming and Ingest
@@ -112,6 +119,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Apache NiFi](https://nifi.apache.org)** – Data-flow management with a drag-and-drop UI. Rich processor library for ingesting from heterogeneous sources. [Docs](https://nifi.apache.org/documentation/)
 - **[Airbyte](https://airbyte.com)** – ELT data integration platform with 600+ connectors. Pulls from APIs, databases, and files into data lakes and lakehouses for ML pipeline ingestion. [Docs](https://docs.airbyte.com) | SDK: Python
 - **[Apache Fluss](https://fluss.apache.org)** – Streaming storage for real-time analytics and AI. Apache-incubating project that integrates with Apache Flink and Iceberg to create sub-second-fresh streaming lakehouses. [Docs](https://fluss.apache.org/docs/)
+- **[Apache SeaTunnel](https://seatunnel.apache.org)** – Distributed data-integration tool for batch and streaming sync across 100+ connectors. [Docs](https://seatunnel.apache.org/docs/)
 - **[dlt (data load tool)](https://dlthub.com)** – Lightweight Python library for loading data from APIs, databases, and files into structured datasets. Auto-infers schemas and normalises nested JSON; pluggable destinations include DuckDB, BigQuery, and S3. [Docs](https://dlthub.com/docs) | SDK: Python
 - **[Meltano](https://meltano.com)** – Declarative, code-first ELT engine built on Singer taps and targets. 500+ connectors, git-managed configuration, and native integrations with dbt, Airflow, and Dagster. [Docs](https://docs.meltano.com) | SDK: Python
 - **[Pathway](https://pathway.com)** – Python streaming ETL framework backed by a Rust engine. Unified batch/streaming API with stateful windowing, exactly-once guarantees, and connectors for Kafka, PostgreSQL, and S3. [Docs](https://pathway.com/developers/) | SDK: Python
@@ -127,8 +135,10 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[CVAT](https://www.cvat.ai)** – Computer vision annotation tool with strong video and 3D support. Originally from Intel. [Docs](https://docs.cvat.ai)
 - **[Doccano](https://doccano.github.io/doccano/)** – Open-source text annotation tool for NER, text classification, and sequence-to-sequence tasks.
 - **[Argilla](https://argilla.io)** – Collaboration platform for AI engineers and domain experts. Part of HuggingFace since 2024. Focused on LLM data curation. [Docs](https://docs.argilla.io) | SDK: Python
+- **[Datumaro](https://open-edge-platform.github.io/datumaro)** – Python library and CLI to build, convert, analyze, and manage computer-vision datasets and annotation formats.
 - **[FiftyOne](https://voxel51.com/fiftyone)** – Open-source dataset curation and visualization platform. Browse, filter, and curate labeled image, video, and 3D datasets; detect duplicates and label errors; run AI-assisted annotation and model evaluation. [Docs](https://docs.voxel51.com) | SDK: Python
 - **[LabelU](https://opendatalab.github.io/labelU/)** – Multimodal annotation toolbox supporting 2D bounding boxes, segmentation, keypoints, polylines, and AI-assisted labeling for image, audio, and video data. SDK: Python
+- **[Potato](https://www.potatoannotator.com)** – Self-hosted, config-driven annotation tool for text, audio, image, and video with LLM-assisted labeling.
 - **[X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling)** – AI-assisted annotation tool integrating SAM, YOLO, and other vision models. Supports bounding boxes, polygons, segmentation, keypoints, and video annotation with GPU/TensorRT acceleration. [Docs](https://github.com/CVHub520/X-AnyLabeling/blob/main/docs/en/get_started.md)
 
 ## Storage Formats and Lakehouses
@@ -142,6 +152,8 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Apache Hudi](https://hudi.apache.org)** – Lakehouse format with incremental processing, record-level indexing, and streaming ingestion. [Docs](https://hudi.apache.org/docs/overview/)
 - **[Apache Parquet](https://parquet.apache.org)** – Columnar storage format optimized for analytics and ML workloads. De-facto standard for feature tables on object storage. [Docs](https://parquet.apache.org/docs/)
 - **[Apache Polaris](https://polaris.apache.org)** – Open-source REST catalog for Apache Iceberg implementing the Iceberg REST API spec. Enables multi-engine interoperability across Spark, Flink, Trino, and Doris with fine-grained access control. [Docs](https://polaris.apache.org/in-dev/unreleased/)
+- **[Apache XTable](https://xtable.apache.org)** – Cross-table converter providing metadata interoperability between Apache Iceberg, Delta Lake, and Apache Hudi.
+- **[DuckLake](https://ducklake.select)** – Lakehouse table format that keeps catalog metadata in a SQL database and data in Parquet files, with a DuckDB extension. [Docs](https://ducklake.select/docs/stable/)
 - **[Lance](https://github.com/lance-format/lance)** – Open lakehouse columnar format for multimodal AI data (images, video, audio, embeddings). 100x faster random access than Parquet, native vector index, and data versioning. Compatible with pandas, Polars, DuckDB, and PyTorch. [Docs](https://docs.lancedb.com/lance) | SDK: Python, Rust
 - **[Unity Catalog](https://unitycatalog.io)** – Open-source universal catalog for data and AI assets. Governs tables, files, functions, and ML models across Delta Lake, Iceberg, Hudi, and Parquet with fine-grained access control and multi-engine support. [Docs](https://docs.unitycatalog.io)
 
@@ -150,6 +162,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 > Reference implementations, demos, and starter projects.
 
 - **[Awesome MLOps (visenger)](https://github.com/visenger/awesome-mlops)** – Broader MLOps reference. Useful companion when you need end-to-end deployment + monitoring beyond pipelines.
+- **[Cookiecutter Data Science](https://cookiecutter-data-science.drivendata.org)** – Project template with a standardized directory structure for reproducible data-science work.
 
 ---
 
